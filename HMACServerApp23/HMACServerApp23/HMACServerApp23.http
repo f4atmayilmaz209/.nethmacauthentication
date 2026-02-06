@@ -1,0 +1,6 @@
+@HMACServerApp23_HostAddress = http://localhost:5232
+
+GET {{HMACServerApp23_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
